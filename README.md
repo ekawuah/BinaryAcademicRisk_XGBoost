@@ -36,6 +36,21 @@ The study aims to provide an interpretable and reproducible machine learning fra
 
 **Note:** This is an academic research project. Model findings will be interpreted as predictive associations, not causal relationships. External institutional validation is outside the current study scope.
 
+## Important methodological notes
+1. Eligibility screening: The primary modelling population is 539 students. The 64 students with an already recorded Semester 1 failed course are excluded from the primary early-prediction analysis because their risk was identifiable at the proposed prediction point.
+
+2. Outcome definition: The Year 1 outcome is At-Risk if CGPA_Y1 < 2.50 OR FAIL_COUNT_Y1 >= 1. These outcome components must never enter the predictor set.
+
+3. Leakage prevention: SHAP feature selection, Optuna tuning, preprocessing and any threshold selection must occur within the training/inner-validation process. The outer test folds must remain untouched until evaluation.
+
+4. Four experiments: These isolate the contribution of SHAP feature selection and hyperparameter optimisation. The fourth experiment is the proposed SP-XGBoost framework.
+
+5. Performance evaluation: PR-AUC is the primary metric because the primary modelling population has an imbalanced outcome distribution (47 At-Risk and 492 Not At-Risk).
+
+6. Validation scope: This is internal validation using nested cross-validation. It is not external validation across institutions.
+
+Figure title: Figure X: Methodological flowchart for the development and internal evaluation of the SHAP- and Optuna-integrated XGBoost framework (SP-XGBoost).
+
 ## Methodology Flowchart
 
 ```mermaid
