@@ -36,3 +36,25 @@ The study aims to provide an interpretable and reproducible machine learning fra
 
 **Note:** This is an academic research project. Model findings will be interpreted as predictive associations, not causal relationships. External institutional validation is outside the current study scope.
 
+flowchart TD
+ A["Institutional historical academic records"] --> B["Final technical data validation"]
+ B --> C["Clean 603-record analytical dataset"]
+ C --> D["Construct binary AT_RISK outcome"]
+ D --> E["Exploratory data analysis"]
+ E --> F["Define eligible Semester 1 predictors"]
+ F --> G["Nested stratified cross-validation"]
+ G --> H1["Baseline XGBoost"]
+ G --> H2["SHAP-XGBoost"]
+ G --> H3["Optuna-Optimised XGBoost"]
+ G --> H4["SP-XGBoost: SHAP + Optuna"]
+ H1 --> I["Out-of-fold model evaluation"]
+ H2 --> I
+ H3 --> I
+ H4 --> I
+ I --> J["Compare predictive performance"]
+ J --> K["SHAP explanations and feature stability"]
+ K --> L["GPA_S1 sensitivity analysis"]
+ L --> M["Final model selection and reporting"]
+ M --> N["Save reproducible final pipeline"]
+
+
