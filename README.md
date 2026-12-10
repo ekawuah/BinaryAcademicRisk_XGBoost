@@ -36,6 +36,9 @@ The study aims to provide an interpretable and reproducible machine learning fra
 
 **Note:** This is an academic research project. Model findings will be interpreted as predictive associations, not causal relationships. External institutional validation is outside the current study scope.
 
+## Methodology Flowchart
+
+```mermaid
 flowchart TD
  A["Institutional historical academic records"] --> B["Final technical data validation"]
  B --> C["Clean 603-record analytical dataset"]
@@ -56,5 +59,3 @@ flowchart TD
  K --> L["GPA_S1 sensitivity analysis"]
  L --> M["Final model selection and reporting"]
  M --> N["Save reproducible final pipeline"]
-
-
