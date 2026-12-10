@@ -49,7 +49,8 @@ The study aims to provide an interpretable and reproducible machine learning fra
 
 6. Validation scope: This is internal validation using nested cross-validation. It is not external validation across institutions.
 
-Figure title: Figure X: Methodological flowchart for the development and internal evaluation of the SHAP- and Optuna-integrated XGBoost framework (SP-XGBoost).
+Figure X: Planned methodological workflow for developing and internally evaluating the SP-XGBoost framework.
+
 
 ## Methodology Flowchart
 
@@ -82,6 +83,3 @@ flowchart TD
     S --> T["Final model selection and reporting"]
     T --> U["Save reproducible modelling pipeline,<br/>parameters, selected features and results"]
     U --> V["Conclusions and recommendations"]
-
-Figure X: Planned methodological workflow for developing and internally evaluating the SP-XGBoost framework.
-
