@@ -39,23 +39,32 @@ The study aims to provide an interpretable and reproducible machine learning fra
 ## Methodology Flowchart
 
 ```mermaid
+
 flowchart TD
- A["Institutional historical academic records"] --> B["Final technical data validation"]
- B --> C["Clean 603-record analytical dataset"]
- C --> D["Construct binary AT_RISK outcome"]
- D --> E["Exploratory data analysis"]
- E --> F["Define eligible Semester 1 predictors"]
- F --> G["Nested stratified cross-validation"]
- G --> H1["Baseline XGBoost"]
- G --> H2["SHAP-XGBoost"]
- G --> H3["Optuna-Optimised XGBoost"]
- G --> H4["SP-XGBoost: SHAP + Optuna"]
- H1 --> I["Out-of-fold model evaluation"]
- H2 --> I
- H3 --> I
- H4 --> I
- I --> J["Compare predictive performance"]
- J --> K["SHAP explanations and feature stability"]
- K --> L["GPA_S1 sensitivity analysis"]
- L --> M["Final model selection and reporting"]
- M --> N["Save reproducible final pipeline"]
+    A["Institutional historical academic records"] --> B["Final technical data validation"]
+    B --> C["Clean analytical dataset<br/>603 student records"]
+    C --> D["Apply prediction-time eligibility criteria"]
+    D --> E["Exclude 64 students with recorded<br/>Semester 1 failed courses"]
+    E --> F["Eligible primary modelling dataset<br/>539 nursing students"]
+    F --> G["Construct and verify binary AT_RISK outcome<br/>At-Risk: CGPA_Y1 < 2.50 OR FAIL_COUNT_Y1 >= 1"]
+    G --> H["Exploratory data analysis<br/>Descriptive statistics, class distribution,<br/>predictor distributions and relationships"]
+    H --> I["Define eligible Semester 1 predictors<br/>Exclude identifiers and outcome components"]
+    I --> J["Data preprocessing<br/>Encoding and transformations within training folds"]
+    J --> K["Nested stratified cross-validation"]
+    K --> L["Inner cross-validation:<br/>SHAP feature selection and Optuna tuning"]
+    L --> M1["Baseline XGBoost"]
+    L --> M2["SHAP-XGBoost"]
+    L --> M3["Optuna-Optimised XGBoost"]
+    L --> M4["SP-XGBoost<br/>SHAP selection + Optuna optimisation"]
+    M1 --> N["Evaluate all models on identical<br/>outer test folds"]
+    M2 --> N
+    M3 --> N
+    M4 --> N
+    N --> O["Out-of-fold performance evaluation<br/>PR-AUC, ROC-AUC, precision, recall,<br/>F1, specificity, balanced accuracy and Brier score"]
+    O --> P["SHAP explanations and<br/>feature-selection stability assessment"]
+    P --> Q["GPA_S1 sensitivity analysis"]
+    Q --> R["Compare model performance<br/>and assess uncertainty"]
+    R --> S["Final model selection and reporting"]
+    S --> T["Save reproducible modelling pipeline,<br/>parameters, selected features and results"]
+    T --> U["Conclusions and recommendations"]
+
