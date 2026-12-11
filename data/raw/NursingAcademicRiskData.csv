@@ -1,0 +1,604 @@
+STUDY_ID,INSTITUTION_ID,ACADEMIC_YEAR,ENTRY_ROUTE,ENTRY_QUALIFICATION,CREDIT_LOAD_S1,CREDITS_EARNED_S1,EXAM_AVG_S1,ATT_RATE_S1,CA_AVG_S1,LATE_ASSIGN_S1,CLIN_ATT_S1,GPA_S1,FAIL_COUNT_Y1,CGPA_Y1,AT_RISK
+SAR001,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,50-64%,80-89%,65-80%,25-49%,80-89%,2.81,0,2.83,Not At-Risk
+SAR002,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,Above 80%,Below 25%,90-100%,3.48,0,3.26,Not At-Risk
+SAR003,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,90-100%,65-80%,Below 25%,90-100%,3.26,0,3.34,Not At-Risk
+SAR004,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,65-80%,Below 25%,70-79%,2.52,0,2.8,Not At-Risk
+SAR005,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,65-80%,Below 25%,70-79%,3.33,1,2.22,At-Risk
+SAR006,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,50-64%,80-89%,65-80%,Below 25%,80-89%,2.81,1,2.42,At-Risk
+SAR007,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,80-89%,Above 80%,Below 25%,80-89%,3.05,0,3.1,Not At-Risk
+SAR008,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,50-64%,Below 25%,70-79%,2.5,0,2.75,Not At-Risk
+SAR009,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,19,Below 50%,70-79%,50-64%,Below 25%,70-79%,1.95,4,1.93,At-Risk
+SAR010,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,50-64%,90-100%,65-80%,Below 25%,90-100%,2.17,1,2.19,At-Risk
+SAR011,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,50-64%,80-89%,65-80%,Below 25%,80-89%,2.61,0,2.72,Not At-Risk
+SAR012,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,21,50-64%,80-89%,50-64%,Below 25%,80-89%,1.63,3,1.72,At-Risk
+SAR013,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,65-80%,Below 25%,70-79%,3.48,0,3.04,Not At-Risk
+SAR014,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,65-80%,Below 25%,90-100%,2.78,1,2.36,At-Risk
+SAR015,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,Above 80%,Below 25%,90-100%,3.33,0,3.2,Not At-Risk
+SAR016,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,Above 80%,Below 25%,90-100%,3.13,0,2.84,Not At-Risk
+SAR017,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,65-80%,Below 25%,90-100%,3.33,0,2.83,Not At-Risk
+SAR018,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,50-64%,90-100%,50-64%,Below 25%,90-100%,2.55,1,2.26,At-Risk
+SAR019,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,50-64%,90-100%,65-80%,Below 25%,90-100%,2.97,0,2.88,Not At-Risk
+SAR020,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,90-100%,Above 80%,Below 25%,90-100%,3.53,0,3.29,Not At-Risk
+SAR021,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,80-89%,Above 80%,Below 25%,80-89%,3.58,0,2.57,Not At-Risk
+SAR022,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,90-100%,Above 80%,Below 25%,90-100%,3.26,0,3.08,Not At-Risk
+SAR023,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,90-100%,65-80%,Below 25%,90-100%,3.13,0,3.26,Not At-Risk
+SAR024,INST01,2023/2024,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,Above 80%,Below 25%,90-100%,3.25,0,3.05,Not At-Risk
+SAR025,INST01,2023/2024,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,Below 25%,90-100%,2.81,0,2.76,Not At-Risk
+SAR026,INST01,2023/2024,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,Below 25%,90-100%,2.83,0,2.7,Not At-Risk
+SAR027,INST01,2023/2024,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,Below 25%,90-100%,2.53,0,2.73,Not At-Risk
+SAR028,INST01,2023/2024,Diploma top-up Level 300,Diploma,26,26,Above 80%,80-89%,65-80%,Below 25%,80-89%,3.44,0,3.49,Not At-Risk
+SAR029,INST01,2023/2024,Diploma top-up Level 300,Diploma,26,26,50-64%,70-79%,65-80%,Below 25%,70-79%,2.53,0,2.5,Not At-Risk
+SAR030,INST01,2023/2024,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,65-80%,Below 25%,70-79%,3.17,0,2.91,Not At-Risk
+SAR031,INST01,2023/2024,Diploma top-up Level 300,Diploma,26,24,50-64%,70-79%,65-80%,Below 25%,70-79%,2.11,1,2.4,At-Risk
+SAR032,INST01,2023/2024,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,65-80%,Below 25%,90-100%,3.36,0,3.5,Not At-Risk
+SAR033,INST01,2023/2024,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,50-64%,Below 25%,70-79%,2.36,1,2.38,At-Risk
+SAR034,INST01,2023/2024,Diploma top-up Level 300,Diploma,26,26,50-64%,70-79%,65-80%,Below 25%,70-79%,2.58,0,2.67,Not At-Risk
+SAR035,INST01,2023/2024,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,Above 80%,Below 25%,90-100%,3.28,0,3.02,Not At-Risk
+SAR036,INST01,2023/2024,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,50-64%,Below 25%,90-100%,2.17,0,2.5,Not At-Risk
+SAR037,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,25,50-64%,90-100%,65-80%,Below 25%,90-100%,1.81,1,2.07,At-Risk
+SAR038,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,50-64%,70-79%,50-64%,Below 25%,70-79%,2.43,1,2.4,At-Risk
+SAR039,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,65-80%,Below 25%,90-100%,3.07,0,3.1,Not At-Risk
+SAR040,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,25,50-64%,80-89%,65-80%,Below 25%,80-89%,1.76,1,2.2,At-Risk
+SAR041,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,19,50-64%,90-100%,65-80%,Below 25%,90-100%,1.33,4,1.75,At-Risk
+SAR042,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,25,50-64%,80-89%,65-80%,25-49%,80-89%,1.79,1,2.37,At-Risk
+SAR043,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,50-64%,90-100%,65-80%,25-49%,90-100%,2.38,0,2.72,Not At-Risk
+SAR044,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,80-89%,65-80%,Below 25%,80-89%,2.67,0,2.82,Not At-Risk
+SAR045,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,17,50-64%,70-79%,65-80%,50-74%,70-79%,1.57,5,1.68,At-Risk
+SAR046,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,25,65-80%,70-79%,65-80%,50-74%,70-79%,2,1,2.25,At-Risk
+SAR047,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,50-64%,Below 25%,70-79%,2.6,0,2.83,Not At-Risk
+SAR048,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,21,50-64%,80-89%,50-64%,Below 25%,80-89%,1.17,3,1.81,At-Risk
+SAR049,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,25,65-80%,90-100%,50-64%,Below 25%,90-100%,2.21,1,2.24,At-Risk
+SAR050,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,70-79%,Above 80%,25-49%,70-79%,3.74,0,3.56,Not At-Risk
+SAR051,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,25,50-64%,80-89%,65-80%,Below 25%,80-89%,1.48,1,2.01,At-Risk
+SAR052,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,25,Above 80%,90-100%,Above 80%,50-74%,90-100%,1.74,1,2.04,At-Risk
+SAR053,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,90-100%,65-80%,Below 25%,90-100%,2.17,0,2.59,Not At-Risk
+SAR054,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,65-80%,Below 25%,90-100%,3.29,0,3.47,Not At-Risk
+SAR055,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,65-80%,Below 25%,70-79%,2.9,0,3.3,Not At-Risk
+SAR056,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,25,65-80%,70-79%,65-80%,Below 25%,70-79%,1.83,1,2.02,At-Risk
+SAR057,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,65-80%,25-49%,90-100%,2.74,0,3.13,Not At-Risk
+SAR058,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,90-100%,50-64%,Below 25%,90-100%,3.05,0,3.31,Not At-Risk
+SAR059,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,50-64%,60-69%,50-64%,50-74%,60-69%,2.38,0,2.73,Not At-Risk
+SAR060,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,50-64%,70-79%,65-80%,Below 25%,70-79%,3.07,0,3.28,Not At-Risk
+SAR061,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,21,50-64%,80-89%,65-80%,Below 25%,80-89%,1.92,3,1.95,At-Risk
+SAR062,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,50-64%,70-79%,65-80%,Below 25%,70-79%,2.4,0,2.92,Not At-Risk
+SAR063,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,90-100%,65-80%,Below 25%,90-100%,2.61,0,2.9,Not At-Risk
+SAR064,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,80-89%,Above 80%,Below 25%,80-89%,2.26,0,2.75,Not At-Risk
+SAR065,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,25,50-64%,90-100%,65-80%,Below 25%,90-100%,1.64,1,2.24,At-Risk
+SAR066,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,80-89%,Above 80%,Below 25%,80-89%,3.05,0,2.96,Not At-Risk
+SAR067,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,90-100%,Above 80%,Below 25%,90-100%,2.14,0,2.54,Not At-Risk
+SAR068,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,90-100%,Above 80%,Below 25%,90-100%,2.86,0,3.18,Not At-Risk
+SAR069,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,65-80%,Below 25%,90-100%,2.86,0,3.03,Not At-Risk
+SAR070,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Below 50%,70-79%,Above 80%,Below 25%,70-79%,2.62,0,2.68,Not At-Risk
+SAR071,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,60-69%,Above 80%,Below 25%,60-69%,2.55,0,2.5,Not At-Risk
+SAR072,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,50-64%,70-79%,65-80%,Below 25%,70-79%,2.69,0,3.03,Not At-Risk
+SAR073,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,60-69%,65-80%,Below 25%,60-69%,3.19,0,3.29,Not At-Risk
+SAR074,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,Above 80%,Below 25%,70-79%,2.4,0,2.95,Not At-Risk
+SAR075,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Below 50%,60-69%,Above 80%,50-74%,60-69%,2.36,0,2.7,Not At-Risk
+SAR076,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,Above 80%,25-49%,70-79%,3.81,0,3.76,Not At-Risk
+SAR077,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,65-80%,25-49%,70-79%,2.81,0,2.94,Not At-Risk
+SAR078,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,65-80%,Below 25%,90-100%,2.19,0,2.73,Not At-Risk
+SAR079,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,90-100%,65-80%,Below 25%,90-100%,2.98,0,3.24,Not At-Risk
+SAR080,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,90-100%,65-80%,Below 25%,90-100%,2.14,0,2.74,Not At-Risk
+SAR081,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,80-89%,Above 80%,Below 25%,80-89%,2.93,0,3.02,Not At-Risk
+SAR082,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Below 50%,60-69%,50-64%,Below 25%,60-69%,2.48,0,2.54,Not At-Risk
+SAR083,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,50-64%,Below 25%,70-79%,2.52,0,3.1,Not At-Risk
+SAR084,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,80-89%,Above 80%,Below 25%,80-89%,3.57,0,3.47,Not At-Risk
+SAR085,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,50-64%,Below 25%,90-100%,3.19,0,3.18,Not At-Risk
+SAR086,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,60-69%,Above 80%,Below 25%,60-69%,2.43,0,2.74,Not At-Risk
+SAR087,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,65-80%,Below 25%,90-100%,3.57,0,3.62,Not At-Risk
+SAR088,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,50-64%,Below 25%,70-79%,2.26,0,2.71,Not At-Risk
+SAR089,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,21,50-64%,70-79%,65-80%,Below 25%,70-79%,1.9,3,1.94,At-Risk
+SAR090,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,21,65-80%,90-100%,65-80%,Below 25%,90-100%,1.52,3,1.94,At-Risk
+SAR091,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,Above 80%,Below 25%,90-100%,3.95,0,3.67,Not At-Risk
+SAR092,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,60-69%,Above 80%,Below 25%,60-69%,3.17,0,3.2,Not At-Risk
+SAR093,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,Above 80%,Below 25%,70-79%,2.5,0,2.64,Not At-Risk
+SAR094,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,50-64%,80-89%,65-80%,50-74%,80-89%,3.24,0,3.12,Not At-Risk
+SAR095,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,65-80%,Below 25%,70-79%,3.6,0,3.66,Not At-Risk
+SAR096,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,90-100%,65-80%,25-49%,90-100%,2.95,0,3.1,Not At-Risk
+SAR097,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,25,65-80%,90-100%,65-80%,25-49%,90-100%,1.69,1,2.19,At-Risk
+SAR098,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,50-64%,50-74%,90-100%,3.4,0,3.1,Not At-Risk
+SAR099,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,70-79%,65-80%,25-49%,70-79%,2.79,0,3.27,Not At-Risk
+SAR100,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,70-79%,Above 80%,Below 25%,70-79%,3.11,0,3.27,Not At-Risk
+SAR101,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,25,Above 80%,80-89%,Above 80%,Below 25%,80-89%,1.98,1,2.44,At-Risk
+SAR102,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,80-89%,65-80%,50-74%,80-89%,2.86,0,3.28,Not At-Risk
+SAR103,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,60-69%,Above 80%,25-49%,60-69%,2.93,0,3.02,Not At-Risk
+SAR104,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,65-80%,50-74%,70-79%,2.19,0,2.54,Not At-Risk
+SAR105,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,50-64%,80-89%,65-80%,25-49%,80-89%,2.57,0,2.87,Not At-Risk
+SAR106,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,60-69%,Above 80%,Below 25%,60-69%,2.45,0,2.94,Not At-Risk
+SAR107,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,19,50-64%,80-89%,Above 80%,Below 25%,80-89%,1.31,4,1.69,At-Risk
+SAR108,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,25,65-80%,70-79%,50-64%,Below 25%,70-79%,1.12,1,2.09,At-Risk
+SAR109,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,65-80%,Below 25%,70-79%,3.02,0,2.96,Not At-Risk
+SAR110,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,Above 80%,Below 25%,90-100%,1.88,0,2.55,Not At-Risk
+SAR111,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,65-80%,Below 25%,90-100%,3.35,0,3.4,Not At-Risk
+SAR112,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,Above 80%,Below 25%,70-79%,2.52,0,2.82,Not At-Risk
+SAR113,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,Above 80%,Below 25%,90-100%,2.52,0,2.69,Not At-Risk
+SAR114,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,90-100%,Above 80%,Below 25%,90-100%,2.96,0,2.76,Not At-Risk
+SAR115,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,50-64%,90-100%,65-80%,Below 25%,90-100%,2.75,0,2.71,Not At-Risk
+SAR116,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,80-89%,Above 80%,Below 25%,80-89%,3.31,0,3.33,Not At-Risk
+SAR117,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,Above 80%,Below 25%,90-100%,3.19,0,3.13,Not At-Risk
+SAR118,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,Above 80%,Below 25%,90-100%,2.75,0,2.64,Not At-Risk
+SAR119,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,65-80%,Below 25%,90-100%,2.85,0,3.03,Not At-Risk
+SAR120,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,70-79%,65-80%,Below 25%,70-79%,3.5,0,3.52,Not At-Risk
+SAR121,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,60-69%,65-80%,Below 25%,60-69%,3.35,0,3.3,Not At-Risk
+SAR122,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,65-80%,Below 25%,70-79%,3.1,0,3.34,Not At-Risk
+SAR123,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,90-100%,65-80%,Below 25%,90-100%,2.67,0,2.91,Not At-Risk
+SAR124,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,65-80%,Below 25%,70-79%,3.38,0,3.12,Not At-Risk
+SAR125,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,60-69%,65-80%,Below 25%,60-69%,3,0,2.61,Not At-Risk
+SAR126,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,70-79%,65-80%,Below 25%,70-79%,2.92,0,2.71,Not At-Risk
+SAR127,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,70-79%,Above 80%,Below 25%,70-79%,2.35,0,2.64,Not At-Risk
+SAR128,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,Above 80%,Below 25%,90-100%,2.63,0,2.65,Not At-Risk
+SAR129,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,65-80%,Below 25%,90-100%,3.19,0,3.06,Not At-Risk
+SAR130,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,60-69%,65-80%,Below 25%,60-69%,3.48,0,3.56,Not At-Risk
+SAR131,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,90-100%,65-80%,Below 25%,90-100%,3.19,0,3.16,Not At-Risk
+SAR132,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,65-80%,Below 25%,70-79%,2.48,0,2.56,Not At-Risk
+SAR133,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,50-64%,Below 25%,70-79%,3.08,0,3.09,Not At-Risk
+SAR134,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,65-80%,25-49%,90-100%,2.42,0,2.67,Not At-Risk
+SAR135,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,Above 80%,Below 25%,90-100%,3.1,0,2.89,Not At-Risk
+SAR136,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,60-69%,Above 80%,50-74%,60-69%,3.35,0,3.35,Not At-Risk
+SAR137,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,65-80%,50-74%,70-79%,2.69,0,2.97,Not At-Risk
+SAR138,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,50-64%,90-100%,Above 80%,25-49%,90-100%,3.52,0,3.46,Not At-Risk
+SAR139,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,50-64%,90-100%,65-80%,25-49%,90-100%,2.88,0,2.74,Not At-Risk
+SAR140,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,70-79%,65-80%,25-49%,70-79%,2.96,0,2.61,Not At-Risk
+SAR141,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,80-89%,Above 80%,25-49%,80-89%,3.02,0,3.21,Not At-Risk
+SAR142,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,50-64%,70-79%,Above 80%,Below 25%,70-79%,3.08,0,2.85,Not At-Risk
+SAR143,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,60-69%,65-80%,Below 25%,60-69%,2.9,0,2.9,Not At-Risk
+SAR144,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,50-64%,70-79%,65-80%,50-74%,70-79%,2.69,0,2.67,Not At-Risk
+SAR145,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,50-64%,90-100%,Above 80%,25-49%,90-100%,2.88,0,3.05,Not At-Risk
+SAR146,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,65-80%,Below 25%,90-100%,3.02,0,2.93,Not At-Risk
+SAR147,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,Above 80%,Below 25%,70-79%,2.67,0,2.64,Not At-Risk
+SAR148,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,Above 80%,50-74%,90-100%,2.52,1,2.39,At-Risk
+SAR149,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,90-100%,Above 80%,Below 25%,90-100%,2.83,0,2.91,Not At-Risk
+SAR150,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,Above 80%,Below 25%,90-100%,3.17,0,3.01,Not At-Risk
+SAR151,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,50-64%,70-79%,Above 80%,50-74%,70-79%,3.23,0,3.15,Not At-Risk
+SAR152,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,Above 80%,25-49%,70-79%,3.25,0,2.81,Not At-Risk
+SAR153,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,50-64%,80-89%,Above 80%,25-49%,80-89%,3.48,0,2.92,Not At-Risk
+SAR154,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,50-64%,80-89%,65-80%,Below 25%,80-89%,2.92,0,2.86,Not At-Risk
+SAR155,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,50-64%,60-69%,65-80%,Below 25%,60-69%,3.38,0,3.3,Not At-Risk
+SAR156,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,65-80%,Below 25%,70-79%,2.63,0,2.71,Not At-Risk
+SAR157,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,60-69%,65-80%,50-74%,60-69%,3.19,0,3.19,Not At-Risk
+SAR158,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,60-69%,65-80%,50-74%,60-69%,3.38,0,3.32,Not At-Risk
+SAR159,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,80-89%,65-80%,Below 25%,80-89%,2.77,0,2.83,Not At-Risk
+SAR160,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,65-80%,Below 25%,70-79%,3.04,0,3.06,Not At-Risk
+SAR161,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,65-80%,Below 25%,70-79%,3.15,0,3,Not At-Risk
+SAR162,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,Above 80%,Below 25%,90-100%,3.35,0,3,Not At-Risk
+SAR163,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,Above 80%,Below 25%,90-100%,2.52,0,2.85,Not At-Risk
+SAR164,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,50-64%,70-79%,Above 80%,50-74%,70-79%,3.17,0,2.97,Not At-Risk
+SAR165,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,50-64%,90-100%,65-80%,25-49%,90-100%,2.56,0,2.66,Not At-Risk
+SAR166,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,65-80%,Below 25%,90-100%,2.77,0,2.7,Not At-Risk
+SAR167,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,90-100%,65-80%,Below 25%,90-100%,2.81,1,2.34,At-Risk
+SAR168,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,80-89%,65-80%,Below 25%,80-89%,2.58,0,2.62,Not At-Risk
+SAR169,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,65-80%,Below 25%,90-100%,3.56,0,3.2,Not At-Risk
+SAR170,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,70-79%,65-80%,Below 25%,70-79%,3.06,0,3.12,Not At-Risk
+SAR171,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,Above 80%,50-74%,70-79%,3.04,0,3.19,Not At-Risk
+SAR172,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,80-89%,Above 80%,25-49%,80-89%,3.33,0,3.49,Not At-Risk
+SAR173,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,80-89%,65-80%,Below 25%,80-89%,3.19,0,3.25,Not At-Risk
+SAR174,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,60-69%,Above 80%,25-49%,60-69%,2.85,0,2.96,Not At-Risk
+SAR175,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,65-80%,Below 25%,70-79%,3.19,0,3.15,Not At-Risk
+SAR176,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,60-69%,65-80%,Below 25%,60-69%,2.65,0,2.61,Not At-Risk
+SAR177,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,70-79%,Above 80%,Below 25%,70-79%,3.02,0,2.57,Not At-Risk
+SAR178,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,80-89%,Above 80%,50-74%,80-89%,2.17,1,2.4,At-Risk
+SAR179,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,50-64%,50-74%,70-79%,3.08,0,3.22,Not At-Risk
+SAR180,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,65-80%,Below 25%,70-79%,3.04,0,2.93,Not At-Risk
+SAR181,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,90-100%,Above 80%,Below 25%,90-100%,2.3,1,2.42,At-Risk
+SAR182,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,Above 80%,90-100%,Above 80%,Below 25%,90-100%,3.35,0,3.2,Not At-Risk
+SAR183,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,65-80%,Below 25%,70-79%,2.31,1,2.27,At-Risk
+SAR184,INST01,2023/2024,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,65-80%,Below 25%,90-100%,3.15,0,3.09,Not At-Risk
+SAR185,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,Above 80%,Below 25%,90-100%,2.48,0,2.77,Not At-Risk
+SAR186,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,27,50-64%,90-100%,65-80%,Below 25%,90-100%,1.6,0,1.88,At-Risk
+SAR187,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,27,50-64%,80-89%,65-80%,Below 25%,80-89%,1.88,0,2.64,Not At-Risk
+SAR188,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,24,50-64%,90-100%,65-80%,Below 25%,90-100%,1.69,1,2.2,At-Risk
+SAR189,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,18,50-64%,80-89%,65-80%,Below 25%,80-89%,1.6,4,1.85,At-Risk
+SAR190,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,27,Above 80%,80-89%,65-80%,25-49%,80-89%,2.79,0,3.05,Not At-Risk
+SAR191,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,27,50-64%,80-89%,Above 80%,Below 25%,80-89%,2.26,0,2.9,Not At-Risk
+SAR192,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,27,Above 80%,90-100%,65-80%,50-74%,90-100%,2.5,0,2.62,Not At-Risk
+SAR193,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,18,50-64%,90-100%,50-64%,50-74%,90-100%,1.07,3,1.83,At-Risk
+SAR194,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,25,50-64%,70-79%,65-80%,25-49%,70-79%,1.31,1,2.1,At-Risk
+SAR195,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,27,Above 80%,60-69%,Above 80%,25-49%,60-69%,3.88,0,3.56,Not At-Risk
+SAR196,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,15,50-64%,70-79%,65-80%,25-49%,70-79%,1.95,5,1.6,At-Risk
+SAR197,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,27,Above 80%,60-69%,Above 80%,25-49%,60-69%,2.55,0,2.79,Not At-Risk
+SAR198,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,Above 80%,Below 25%,90-100%,2.9,0,3.24,Not At-Risk
+SAR199,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,25,Above 80%,70-79%,Above 80%,Below 25%,70-79%,1.83,1,2.29,At-Risk
+SAR200,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,Above 80%,Below 25%,90-100%,2.6,0,2.86,Not At-Risk
+SAR201,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,27,65-80%,80-89%,Above 80%,Below 25%,80-89%,3.43,0,3.17,Not At-Risk
+SAR202,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,65-80%,Below 25%,90-100%,3.14,0,3.22,Not At-Risk
+SAR203,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,27,65-80%,90-100%,65-80%,Below 25%,90-100%,2.9,0,2.94,Not At-Risk
+SAR204,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,27,50-64%,70-79%,Above 80%,25-49%,70-79%,2.33,0,2.51,Not At-Risk
+SAR205,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,27,65-80%,80-89%,Above 80%,Below 25%,80-89%,3.24,0,2.98,Not At-Risk
+SAR206,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,27,Above 80%,80-89%,65-80%,50-74%,80-89%,3.26,0,3.24,Not At-Risk
+SAR207,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,24,Above 80%,90-100%,65-80%,50-74%,90-100%,2.14,1,2.41,At-Risk
+SAR208,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,27,65-80%,80-89%,65-80%,25-49%,80-89%,3.02,0,2.95,Not At-Risk
+SAR209,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,27,Above 80%,80-89%,65-80%,25-49%,80-89%,2.57,0,2.68,Not At-Risk
+SAR210,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,27,65-80%,80-89%,Above 80%,25-49%,80-89%,2.81,0,2.98,Not At-Risk
+SAR211,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,27,65-80%,70-79%,65-80%,25-49%,70-79%,2.55,0,2.59,Not At-Risk
+SAR212,INST01,2024/2025,Diploma top-up Level 200,Certificate,27,25,50-64%,70-79%,65-80%,Below 25%,70-79%,1.6,1,2.4,At-Risk
+SAR213,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,Above 80%,50-74%,70-79%,2.4,0,2.91,Not At-Risk
+SAR214,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,24,50-64%,60-69%,Above 80%,50-74%,60-69%,1.93,1,2.06,At-Risk
+SAR215,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,23,65-80%,60-69%,65-80%,25-49%,60-69%,1.52,1,2.15,At-Risk
+SAR216,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,23,50-64%,70-79%,65-80%,25-49%,70-79%,1.98,1,2.35,At-Risk
+SAR217,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,Above 80%,25-49%,80-89%,3.76,0,3.65,Not At-Risk
+SAR218,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,24,65-80%,90-100%,50-64%,25-49%,90-100%,1.67,1,2.26,At-Risk
+SAR219,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,Above 80%,Below 25%,60-69%,2.43,0,2.79,Not At-Risk
+SAR220,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,50-64%,90-100%,Above 80%,50-74%,90-100%,2.43,1,2.44,At-Risk
+SAR221,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,65-80%,50-74%,70-79%,2.29,0,2.67,Not At-Risk
+SAR222,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,23,65-80%,70-79%,65-80%,25-49%,70-79%,2.05,1,2.11,At-Risk
+SAR223,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,Above 80%,25-49%,90-100%,3.74,0,3.69,Not At-Risk
+SAR224,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,Above 80%,25-49%,90-100%,3.71,0,3.64,Not At-Risk
+SAR225,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,Above 80%,25-49%,80-89%,3.45,0,3.39,Not At-Risk
+SAR226,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,65-80%,Below 25%,70-79%,3.4,0,3.43,Not At-Risk
+SAR227,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,65-80%,50-74%,80-89%,2.26,0,2.68,Not At-Risk
+SAR228,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,65-80%,50-74%,70-79%,3.38,0,3.25,Not At-Risk
+SAR229,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,25-49%,90-100%,2.93,0,2.88,Not At-Risk
+SAR230,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,24,65-80%,80-89%,Above 80%,25-49%,80-89%,1.83,1,2.39,At-Risk
+SAR231,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,50-64%,25-49%,90-100%,2.5,0,2.55,Not At-Risk
+SAR232,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,50-64%,25-49%,80-89%,2.48,0,2.61,Not At-Risk
+SAR233,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,Above 80%,Below 25%,90-100%,2.45,0,2.9,Not At-Risk
+SAR234,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,50-64%,50-74%,90-100%,2.69,0,2.87,Not At-Risk
+SAR235,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,Above 80%,50-74%,90-100%,2.38,0,2.53,Not At-Risk
+SAR236,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,25,65-80%,70-79%,65-80%,25-49%,70-79%,1.57,1,2.36,At-Risk
+SAR237,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,60-69%,50-64%,25-49%,60-69%,2.26,0,2.69,Not At-Risk
+SAR238,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,25,65-80%,70-79%,Above 80%,25-49%,70-79%,2.33,1,2.48,At-Risk
+SAR239,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,21,50-64%,60-69%,65-80%,25-49%,60-69%,1.26,3,1.93,At-Risk
+SAR240,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,Below 25%,70-79%,2.79,0,2.95,Not At-Risk
+SAR241,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,25,Above 80%,60-69%,Above 80%,25-49%,60-69%,2.21,1,2.3,At-Risk
+SAR242,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,Above 80%,25-49%,70-79%,2.31,0,2.64,Not At-Risk
+SAR243,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,65-80%,25-49%,70-79%,3.14,0,3.24,Not At-Risk
+SAR244,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,65-80%,25-49%,90-100%,3.02,0,3.23,Not At-Risk
+SAR245,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,25-49%,90-100%,3.24,0,3.21,Not At-Risk
+SAR246,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,65-80%,25-49%,70-79%,2.88,0,3.08,Not At-Risk
+SAR247,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,22,50-64%,70-79%,65-80%,Below 25%,70-79%,1.33,2,1.99,At-Risk
+SAR248,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,24,Above 80%,70-79%,65-80%,50-74%,70-79%,1.74,1,2.05,At-Risk
+SAR249,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,24,50-64%,80-89%,Above 80%,50-74%,80-89%,1.88,1,2.19,At-Risk
+SAR250,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,Above 80%,Below 25%,90-100%,3.2,0,3.4,Not At-Risk
+SAR251,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,65-80%,Below 25%,70-79%,2.86,0,3.12,Not At-Risk
+SAR252,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,Above 80%,25-49%,80-89%,1.95,0,2.59,Not At-Risk
+SAR253,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,65-80%,25-49%,90-100%,2.3,0,2.56,Not At-Risk
+SAR254,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,65-80%,Below 25%,60-69%,2.89,0,3.29,Not At-Risk
+SAR255,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,Above 80%,50-74%,90-100%,2.86,0,3.19,Not At-Risk
+SAR256,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,Above 80%,50-74%,70-79%,3.27,0,3.39,Not At-Risk
+SAR257,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,50-64%,25-49%,70-79%,2.32,0,2.6,Not At-Risk
+SAR258,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,65-80%,25-49%,90-100%,1.95,0,2.71,Not At-Risk
+SAR259,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,Above 80%,25-49%,90-100%,2.82,0,3.11,Not At-Risk
+SAR260,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,60-69%,65-80%,25-49%,60-69%,3,0,3.04,Not At-Risk
+SAR261,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,23,65-80%,70-79%,Above 80%,Below 25%,70-79%,1.91,1,2.44,At-Risk
+SAR262,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,Above 80%,50-74%,80-89%,2.84,0,3.11,Not At-Risk
+SAR263,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,50-74%,70-79%,2.93,0,2.99,Not At-Risk
+SAR264,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,Above 80%,25-49%,90-100%,2.68,0,3.14,Not At-Risk
+SAR265,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,80-89%,Above 80%,Below 25%,80-89%,2.64,0,2.77,Not At-Risk
+SAR266,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,50-64%,90-100%,Above 80%,Below 25%,90-100%,2.98,0,3.12,Not At-Risk
+SAR267,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,65-80%,25-49%,80-89%,2.09,0,2.54,Not At-Risk
+SAR268,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,65-80%,Below 25%,90-100%,2.09,0,2.65,Not At-Risk
+SAR269,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,50-74%,90-100%,2.73,0,3.09,Not At-Risk
+SAR270,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,65-80%,50-74%,90-100%,2.05,1,2.29,At-Risk
+SAR271,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,65-80%,25-49%,70-79%,3.16,0,3.47,Not At-Risk
+SAR272,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,65-80%,25-49%,60-69%,2.32,0,3.03,Not At-Risk
+SAR273,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,Above 80%,25-49%,70-79%,2.34,0,3.1,Not At-Risk
+SAR274,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,65-80%,25-49%,70-79%,2.45,1,2.16,At-Risk
+SAR275,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,65-80%,Below 25%,70-79%,2.41,0,2.74,Not At-Risk
+SAR276,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,24,65-80%,80-89%,65-80%,50-74%,80-89%,1.52,1,2.04,At-Risk
+SAR277,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,65-80%,50-74%,70-79%,2.25,0,2.7,Not At-Risk
+SAR278,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,65-80%,25-49%,70-79%,3.31,0,3.35,Not At-Risk
+SAR279,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,Above 80%,25-49%,90-100%,3,0,3.25,Not At-Risk
+SAR280,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,Above 80%,Below 25%,90-100%,2.23,0,2.58,Not At-Risk
+SAR281,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,50-64%,Below 25%,90-100%,2.61,0,3.09,Not At-Risk
+SAR282,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,23,50-64%,90-100%,65-80%,Below 25%,90-100%,1.95,1,2.31,At-Risk
+SAR283,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,25,65-80%,90-100%,Above 80%,50-74%,90-100%,1.89,1,2.35,At-Risk
+SAR284,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,65-80%,50-74%,80-89%,2.27,0,2.69,Not At-Risk
+SAR285,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,Above 80%,50-74%,90-100%,2.55,0,2.87,Not At-Risk
+SAR286,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,Above 80%,25-49%,80-89%,2.64,0,3,Not At-Risk
+SAR287,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,Above 80%,25-49%,90-100%,2.34,0,2.69,Not At-Risk
+SAR288,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,23,50-64%,70-79%,65-80%,25-49%,70-79%,2.34,1,2.39,At-Risk
+SAR289,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,Above 80%,Below 25%,70-79%,3.14,0,3.45,Not At-Risk
+SAR290,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,Above 80%,50-74%,90-100%,2.89,0,2.99,Not At-Risk
+SAR291,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,25,65-80%,90-100%,Above 80%,50-74%,90-100%,1.45,1,2.26,At-Risk
+SAR292,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,65-80%,25-49%,60-69%,3.55,0,3.65,Not At-Risk
+SAR293,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,65-80%,25-49%,70-79%,2.34,0,2.87,Not At-Risk
+SAR294,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,80-89%,65-80%,25-49%,80-89%,2.82,0,3.1,Not At-Risk
+SAR295,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,65-80%,25-49%,70-79%,2.64,0,3.01,Not At-Risk
+SAR296,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,65-80%,Below 25%,90-100%,2.41,0,2.88,Not At-Risk
+SAR297,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,80-89%,65-80%,50-74%,80-89%,2.41,0,2.91,Not At-Risk
+SAR298,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,65-80%,50-74%,90-100%,2.68,0,2.89,Not At-Risk
+SAR299,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,65-80%,Below 25%,80-89%,3.19,0,3.05,Not At-Risk
+SAR300,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,Above 80%,Below 25%,90-100%,2.75,0,2.99,Not At-Risk
+SAR301,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,Above 80%,Below 25%,90-100%,2.61,0,2.85,Not At-Risk
+SAR302,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,25-49%,90-100%,3.18,0,3.43,Not At-Risk
+SAR303,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,65-80%,Below 25%,70-79%,2.18,0,2.64,Not At-Risk
+SAR304,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,60-69%,65-80%,50-74%,60-69%,3.3,0,3.13,Not At-Risk
+SAR305,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,65-80%,50-74%,70-79%,2.48,0,2.59,Not At-Risk
+SAR306,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,60-69%,65-80%,25-49%,60-69%,3.43,0,3.44,Not At-Risk
+SAR307,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,Above 80%,25-49%,70-79%,3.27,0,3.38,Not At-Risk
+SAR308,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,Above 80%,25-49%,60-69%,2.41,0,2.88,Not At-Risk
+SAR309,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,24,65-80%,70-79%,Above 80%,25-49%,70-79%,1.57,1,2.05,At-Risk
+SAR310,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,Below 25%,70-79%,2.16,0,2.72,Not At-Risk
+SAR311,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,Above 80%,50-74%,80-89%,3.11,0,3.38,Not At-Risk
+SAR312,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,24,65-80%,80-89%,Above 80%,50-74%,80-89%,2.2,1,2.41,At-Risk
+SAR313,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,60-69%,Above 80%,25-49%,60-69%,2.75,0,2.97,Not At-Risk
+SAR314,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,65-80%,25-49%,70-79%,2.27,0,2.55,Not At-Risk
+SAR315,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,60-69%,65-80%,25-49%,60-69%,3.25,0,3.5,Not At-Risk
+SAR316,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,60-69%,65-80%,25-49%,60-69%,2.7,0,2.86,Not At-Risk
+SAR317,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,65-80%,Below 25%,80-89%,2.89,0,2.97,Not At-Risk
+SAR318,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,65-80%,25-49%,70-79%,2.93,0,3.17,Not At-Risk
+SAR319,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,25,Above 80%,70-79%,65-80%,25-49%,70-79%,1.95,1,2.23,At-Risk
+SAR320,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,25-49%,90-100%,2,0,2.72,Not At-Risk
+SAR321,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,65-80%,25-49%,90-100%,1.98,0,2.81,Not At-Risk
+SAR322,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,20,50-64%,70-79%,65-80%,25-49%,70-79%,1.1,4,1.67,At-Risk
+SAR323,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,Above 80%,25-49%,90-100%,2.59,0,2.96,Not At-Risk
+SAR324,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,Below 25%,90-100%,2.36,0,2.73,Not At-Risk
+SAR325,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,Below 25%,90-100%,2.27,0,2.57,Not At-Risk
+SAR326,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,80-89%,65-80%,50-74%,80-89%,2.82,0,3.22,Not At-Risk
+SAR327,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,25-49%,90-100%,2.05,1,2.39,At-Risk
+SAR328,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,Above 80%,25-49%,90-100%,2.36,0,2.92,Not At-Risk
+SAR329,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,25-49%,90-100%,2,0,2.51,Not At-Risk
+SAR330,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,65-80%,25-49%,80-89%,2.45,0,3.01,Not At-Risk
+SAR331,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,Below 25%,70-79%,2.41,0,2.7,Not At-Risk
+SAR332,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,65-80%,50-74%,70-79%,1.8,1,2.29,At-Risk
+SAR333,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,60-69%,65-80%,25-49%,60-69%,2.5,0,2.66,Not At-Risk
+SAR334,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,25-49%,70-79%,2.05,1,2.32,At-Risk
+SAR335,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,Above 80%,50-74%,60-69%,2.11,0,2.85,Not At-Risk
+SAR336,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,Above 80%,25-49%,70-79%,3.23,0,3.17,Not At-Risk
+SAR337,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,25-49%,70-79%,3,0,3.4,Not At-Risk
+SAR338,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,Above 80%,Below 25%,90-100%,2.64,0,2.92,Not At-Risk
+SAR339,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,Above 80%,50-74%,90-100%,2.16,0,2.54,Not At-Risk
+SAR340,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,Above 80%,50-74%,60-69%,3.17,0,3.41,Not At-Risk
+SAR341,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,65-80%,25-49%,90-100%,3.5,0,3.53,Not At-Risk
+SAR342,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,65-80%,25-49%,70-79%,3.32,0,3.43,Not At-Risk
+SAR343,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,65-80%,25-49%,70-79%,3.09,0,3.39,Not At-Risk
+SAR344,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,50-64%,90-100%,65-80%,Below 25%,90-100%,2.59,1,2.34,At-Risk
+SAR345,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,65-80%,Below 25%,90-100%,3.44,0,3.45,Not At-Risk
+SAR346,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,65-80%,25-49%,60-69%,3.3,0,3.39,Not At-Risk
+SAR347,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,65-80%,50-74%,70-79%,2.76,0,2.88,Not At-Risk
+SAR348,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,Below 25%,90-100%,2.22,0,2.55,Not At-Risk
+SAR349,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,Above 80%,Below 25%,90-100%,2.61,0,2.88,Not At-Risk
+SAR350,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,Below 25%,70-79%,3,0,3.13,Not At-Risk
+SAR351,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,80-89%,65-80%,Below 25%,80-89%,2.76,0,2.79,Not At-Risk
+SAR352,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,Below 25%,70-79%,2.85,0,3.08,Not At-Risk
+SAR353,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,60-69%,65-80%,Below 25%,60-69%,3.06,0,3.13,Not At-Risk
+SAR354,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,65-80%,Below 25%,70-79%,3.07,0,3.19,Not At-Risk
+SAR355,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,65-80%,Below 25%,60-69%,2.89,0,3.08,Not At-Risk
+SAR356,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,Below 25%,90-100%,2.22,1,2.41,At-Risk
+SAR357,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,50-64%,70-79%,65-80%,Below 25%,70-79%,2.28,1,2.33,At-Risk
+SAR358,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,65-80%,Below 25%,90-100%,2.56,0,2.73,Not At-Risk
+SAR359,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,65-80%,Below 25%,90-100%,2.69,0,2.75,Not At-Risk
+SAR360,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,Above 80%,Below 25%,90-100%,2.91,0,3.07,Not At-Risk
+SAR361,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,65-80%,25-49%,70-79%,3.3,0,3.35,Not At-Risk
+SAR362,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,65-80%,25-49%,70-79%,3.43,0,3.13,Not At-Risk
+SAR363,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,Above 80%,25-49%,80-89%,3.26,0,3.17,Not At-Risk
+SAR364,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,80-89%,Above 80%,25-49%,80-89%,2.81,0,3.12,Not At-Risk
+SAR365,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,50-64%,25-49%,80-89%,2.3,0,2.63,Not At-Risk
+SAR366,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,65-80%,Below 25%,70-79%,2.81,0,3.05,Not At-Risk
+SAR367,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,60-69%,Above 80%,Below 25%,80-89%,2.67,0,2.62,Not At-Risk
+SAR368,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,60-69%,65-80%,50-74%,60-69%,3.44,0,3.21,Not At-Risk
+SAR369,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,Above 80%,25-49%,80-89%,3.28,0,3.31,Not At-Risk
+SAR370,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,25-49%,70-79%,2.78,0,2.77,Not At-Risk
+SAR371,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,Above 80%,25-49%,70-79%,3.35,0,3.37,Not At-Risk
+SAR372,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,50-64%,90-100%,Above 80%,25-49%,90-100%,2.65,0,2.84,Not At-Risk
+SAR373,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,50-64%,90-100%,Above 80%,Below 25%,90-100%,2.43,1,2.38,At-Risk
+SAR374,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,Above 80%,50-74%,70-79%,3.02,0,2.77,Not At-Risk
+SAR375,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,50-64%,90-100%,Above 80%,50-74%,90-100%,3.43,0,3.09,Not At-Risk
+SAR376,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,65-80%,25-49%,90-100%,2.5,0,2.77,Not At-Risk
+SAR377,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,25-49%,90-100%,2.74,0,2.74,Not At-Risk
+SAR378,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,50-64%,80-89%,65-80%,25-49%,80-89%,3.17,0,3.01,Not At-Risk
+SAR379,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,65-80%,25-49%,90-100%,2.91,0,3.11,Not At-Risk
+SAR380,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,65-80%,Below 25%,70-79%,3.02,0,3.18,Not At-Risk
+SAR381,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,23,Above 80%,70-79%,65-80%,50-74%,70-79%,2.37,1,2.14,At-Risk
+SAR382,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,80-89%,65-80%,50-74%,80-89%,2.63,0,2.65,Not At-Risk
+SAR383,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,80-89%,65-80%,25-49%,80-89%,2.81,0,2.88,Not At-Risk
+SAR384,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,60-69%,Above 80%,25-49%,70-79%,2.61,0,2.88,Not At-Risk
+SAR385,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,25-49%,70-79%,2.89,0,2.81,Not At-Risk
+SAR386,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,25-49%,90-100%,2.74,1,2.42,At-Risk
+SAR387,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,60-69%,65-80%,Below 25%,70-79%,3.22,0,3.04,Not At-Risk
+SAR388,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,65-80%,50-74%,80-89%,2.46,1,2.33,At-Risk
+SAR389,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,65-80%,50-74%,80-89%,2.5,1,2.27,At-Risk
+SAR390,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,65-80%,25-49%,80-89%,2.94,0,2.89,Not At-Risk
+SAR391,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,Above 80%,25-49%,90-100%,3,0,2.89,Not At-Risk
+SAR392,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,Above 80%,25-49%,90-100%,2.2,0,2.54,Not At-Risk
+SAR393,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,25-49%,70-79%,2.44,1,2.38,At-Risk
+SAR394,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,Above 80%,Below 25%,90-100%,3.06,0,3.25,Not At-Risk
+SAR395,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,Above 80%,50-74%,90-100%,2.44,1,2.45,At-Risk
+SAR396,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,Above 80%,50-74%,90-100%,2.78,0,2.93,Not At-Risk
+SAR397,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,80-89%,Above 80%,25-49%,80-89%,3.41,0,3.28,Not At-Risk
+SAR398,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,50-64%,90-100%,65-80%,25-49%,90-100%,3.11,0,3.14,Not At-Risk
+SAR399,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,65-80%,25-49%,80-89%,3.46,0,3.16,Not At-Risk
+SAR400,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,80-89%,65-80%,25-49%,80-89%,3.11,0,2.72,Not At-Risk
+SAR401,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,65-80%,Below 25%,80-89%,2.93,0,2.82,Not At-Risk
+SAR402,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,65-80%,50-74%,90-100%,2.65,0,2.73,Not At-Risk
+SAR403,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,50-74%,90-100%,2.56,1,2.4,At-Risk
+SAR404,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,65-80%,25-49%,70-79%,3.02,0,3.11,Not At-Risk
+SAR405,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,65-80%,Below 25%,60-69%,2.94,0,2.9,Not At-Risk
+SAR406,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,Above 80%,Below 25%,70-79%,2.91,0,3.03,Not At-Risk
+SAR407,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,Above 80%,Below 25%,60-69%,3.24,0,3.12,Not At-Risk
+SAR408,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,65-80%,Below 25%,90-100%,3,0,3.09,Not At-Risk
+SAR409,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,65-80%,50-74%,60-69%,2.63,0,2.59,Not At-Risk
+SAR410,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,65-80%,50-74%,70-79%,2.56,0,2.84,Not At-Risk
+SAR411,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,25-49%,90-100%,2.87,0,3.06,Not At-Risk
+SAR412,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,65-80%,25-49%,80-89%,2.67,0,2.85,Not At-Risk
+SAR413,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,25-49%,90-100%,2.19,0,2.59,Not At-Risk
+SAR414,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,65-80%,25-49%,70-79%,2.87,0,2.9,Not At-Risk
+SAR415,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,65-80%,25-49%,70-79%,1.9,0,2.55,Not At-Risk
+SAR416,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,65-80%,50-74%,80-89%,3.39,0,3.13,Not At-Risk
+SAR417,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,50-64%,50-74%,90-100%,2.96,0,2.89,Not At-Risk
+SAR418,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,80-89%,50-64%,25-49%,80-89%,2.85,0,2.61,Not At-Risk
+SAR419,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,65-80%,25-49%,80-89%,2.69,0,2.72,Not At-Risk
+SAR420,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,Above 80%,25-49%,80-89%,3.48,0,3.2,Not At-Risk
+SAR421,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,50-64%,25-49%,70-79%,3.43,0,3.2,Not At-Risk
+SAR422,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,Below 25%,70-79%,3.61,0,3.28,Not At-Risk
+SAR423,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,50-64%,25-49%,70-79%,3.31,0,3.19,Not At-Risk
+SAR424,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,60-69%,50-64%,25-49%,60-69%,2.65,0,2.73,Not At-Risk
+SAR425,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,65-80%,25-49%,60-69%,3.02,0,3.03,Not At-Risk
+SAR426,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,Above 80%,25-49%,60-69%,2.89,0,3.15,Not At-Risk
+SAR427,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,Above 80%,25-49%,80-89%,3.06,0,3.28,Not At-Risk
+SAR428,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,65-80%,25-49%,90-100%,2.76,0,2.71,Not At-Risk
+SAR429,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,60-69%,Above 80%,Below 25%,60-69%,2.59,0,2.51,Not At-Risk
+SAR430,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,Above 80%,Below 25%,90-100%,3.09,0,2.84,Not At-Risk
+SAR431,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,Above 80%,Below 25%,70-79%,2.43,0,2.75,Not At-Risk
+SAR432,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,Above 80%,Below 25%,70-79%,2.89,0,2.9,Not At-Risk
+SAR433,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,50-64%,90-100%,Above 80%,Below 25%,90-100%,2.54,0,2.77,Not At-Risk
+SAR434,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,25-49%,90-100%,2.91,0,3.01,Not At-Risk
+SAR435,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,65-80%,25-49%,60-69%,2.78,0,2.53,Not At-Risk
+SAR436,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,20,50-64%,70-79%,65-80%,Below 25%,70-79%,1.94,4,1.92,At-Risk
+SAR437,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,80-89%,Above 80%,50-74%,80-89%,2.48,0,2.57,Not At-Risk
+SAR438,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,65-80%,25-49%,70-79%,2.46,0,2.85,Not At-Risk
+SAR439,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,65-80%,25-49%,90-100%,3.19,0,3.05,Not At-Risk
+SAR440,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,65-80%,25-49%,80-89%,2.35,1,2.39,At-Risk
+SAR441,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,65-80%,25-49%,90-100%,2.96,0,2.83,Not At-Risk
+SAR442,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,80-89%,Above 80%,25-49%,80-89%,3.91,0,3.58,Not At-Risk
+SAR443,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,65-80%,Below 25%,90-100%,3.09,0,2.93,Not At-Risk
+SAR444,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,Below 25%,90-100%,2.5,0,2.57,Not At-Risk
+SAR445,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,Above 80%,25-49%,90-100%,2.85,0,2.95,Not At-Risk
+SAR446,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,25-49%,70-79%,2.37,1,2.42,At-Risk
+SAR447,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,60-69%,65-80%,50-74%,60-69%,2.98,0,3.03,Not At-Risk
+SAR448,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,25-49%,70-79%,3.31,0,3.21,Not At-Risk
+SAR449,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,Below 25%,70-79%,3.17,0,3.14,Not At-Risk
+SAR450,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,Below 25%,70-79%,2.81,0,2.97,Not At-Risk
+SAR451,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,60-69%,Above 80%,50-74%,60-69%,3.2,0,3.11,Not At-Risk
+SAR452,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,Above 80%,50-74%,70-79%,2.63,0,2.61,Not At-Risk
+SAR453,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,65-80%,25-49%,70-79%,2.43,0,2.53,Not At-Risk
+SAR454,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,25-49%,90-100%,3.31,0,3.38,Not At-Risk
+SAR455,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,50-64%,90-100%,Above 80%,25-49%,90-100%,3.17,0,3.15,Not At-Risk
+SAR456,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,25-49%,70-79%,2.91,0,2.98,Not At-Risk
+SAR457,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,Above 80%,Below 25%,70-79%,3.11,0,2.93,Not At-Risk
+SAR458,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,65-80%,50-74%,70-79%,2.89,0,2.8,Not At-Risk
+SAR459,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,60-69%,65-80%,50-74%,60-69%,2.57,0,2.62,Not At-Risk
+SAR460,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,65-80%,25-49%,60-69%,2.94,0,2.88,Not At-Risk
+SAR461,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,65-80%,25-49%,70-79%,3.57,0,3.3,Not At-Risk
+SAR462,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,Above 80%,25-49%,80-89%,2.8,0,2.74,Not At-Risk
+SAR463,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,50-64%,25-49%,90-100%,3.11,0,2.9,Not At-Risk
+SAR464,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,50-64%,25-49%,60-69%,3.02,0,2.93,Not At-Risk
+SAR465,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,50-64%,90-100%,Above 80%,50-74%,90-100%,2.98,0,2.96,Not At-Risk
+SAR466,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,50-64%,50-74%,70-79%,2.93,0,2.93,Not At-Risk
+SAR467,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,65-80%,Below 25%,70-79%,3,1,2.45,At-Risk
+SAR468,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,Below 25%,90-100%,2.39,1,2.38,At-Risk
+SAR469,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,50-64%,25-49%,90-100%,3.39,0,2.92,Not At-Risk
+SAR470,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,Above 80%,25-49%,60-69%,2.59,0,2.76,Not At-Risk
+SAR471,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,Above 80%,Below 25%,70-79%,2.63,0,2.66,Not At-Risk
+SAR472,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,80-89%,Above 80%,50-74%,80-89%,2.52,0,2.63,Not At-Risk
+SAR473,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,Above 80%,50-74%,70-79%,3.19,0,3.14,Not At-Risk
+SAR474,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,Above 80%,Below 25%,90-100%,3.07,0,2.73,Not At-Risk
+SAR475,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,65-80%,25-49%,80-89%,2.41,0,2.5,Not At-Risk
+SAR476,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,Below 25%,90-100%,2.54,0,2.52,Not At-Risk
+SAR477,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,65-80%,Below 25%,80-89%,2.76,0,2.7,Not At-Risk
+SAR478,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,25,65-80%,90-100%,65-80%,Below 25%,90-100%,1.58,1,2.33,At-Risk
+SAR479,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,Below 25%,90-100%,1.5,0,2.6,Not At-Risk
+SAR480,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,Below 25%,90-100%,1.87,0,2.64,Not At-Risk
+SAR481,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,Above 80%,25-49%,70-79%,3.07,0,3.06,Not At-Risk
+SAR482,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,Above 80%,25-49%,60-69%,3.22,0,2.79,Not At-Risk
+SAR483,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,65-80%,Below 25%,70-79%,2.7,0,2.78,Not At-Risk
+SAR484,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,60-69%,Above 80%,25-49%,60-69%,2.54,0,2.55,Not At-Risk
+SAR485,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,65-80%,Below 25%,70-79%,3.13,0,3.21,Not At-Risk
+SAR486,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,60-69%,65-80%,50-74%,60-69%,2.3,1,2.37,At-Risk
+SAR487,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,50-74%,70-79%,3.15,0,3.18,Not At-Risk
+SAR488,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,25-49%,70-79%,3.54,0,3.58,Not At-Risk
+SAR489,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,80-89%,50-64%,25-49%,80-89%,3.41,0,3.2,Not At-Risk
+SAR490,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,80-89%,65-80%,25-49%,80-89%,3.74,0,3.43,Not At-Risk
+SAR491,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,Above 80%,25-49%,80-89%,3.43,0,3.01,Not At-Risk
+SAR492,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,65-80%,Below 25%,70-79%,3.31,0,3.36,Not At-Risk
+SAR493,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,50-74%,70-79%,3.15,1,3.1,At-Risk
+SAR494,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,50-74%,70-79%,2.78,0,3.02,Not At-Risk
+SAR495,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,60-69%,Above 80%,50-74%,60-69%,2.76,0,2.94,Not At-Risk
+SAR496,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,60-69%,Above 80%,25-49%,60-69%,2.5,0,2.78,Not At-Risk
+SAR497,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,25-49%,70-79%,1.9,0,2.3,At-Risk
+SAR498,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,Above 80%,25-49%,80-89%,3.41,0,3.05,Not At-Risk
+SAR499,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,Below 25%,90-100%,3.37,0,3.27,Not At-Risk
+SAR500,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,60-69%,65-80%,Below 25%,60-69%,2.98,0,3.01,Not At-Risk
+SAR501,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,Below 25%,90-100%,3.09,0,3.34,Not At-Risk
+SAR502,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,50-64%,70-79%,65-80%,25-49%,70-79%,3.19,0,3.07,Not At-Risk
+SAR503,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,50-64%,70-79%,50-64%,Below 25%,70-79%,3.17,0,3.19,Not At-Risk
+SAR504,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,25-49%,90-100%,2.74,0,2.91,Not At-Risk
+SAR505,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,Above 80%,Below 25%,90-100%,3.04,0,2.98,Not At-Risk
+SAR506,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,Above 80%,Below 25%,60-69%,2.81,0,2.88,Not At-Risk
+SAR507,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,65-80%,50-74%,70-79%,2.83,0,2.58,Not At-Risk
+SAR508,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,80-89%,65-80%,Below 25%,80-89%,2.11,1,2.38,At-Risk
+SAR509,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,65-80%,25-49%,70-79%,2.74,0,2.77,Not At-Risk
+SAR510,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,Below 25%,90-100%,3.48,0,3.41,Not At-Risk
+SAR511,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,80-89%,65-80%,Below 25%,80-89%,3.3,0,3.11,Not At-Risk
+SAR512,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,65-80%,Below 25%,90-100%,3.59,0,3.34,Not At-Risk
+SAR513,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,50-64%,80-89%,Above 80%,Below 25%,80-89%,3.35,0,3.19,Not At-Risk
+SAR514,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,50-64%,90-100%,65-80%,Below 25%,90-100%,2.46,0,2.56,Not At-Risk
+SAR515,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,65-80%,Below 25%,90-100%,2.94,0,2.88,Not At-Risk
+SAR516,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,Below 25%,90-100%,2.89,0,2.71,Not At-Risk
+SAR517,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,65-80%,Below 25%,70-79%,3.61,0,3.44,Not At-Risk
+SAR518,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,50-64%,25-49%,60-69%,2.89,0,3.05,Not At-Risk
+SAR519,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,65-80%,25-49%,70-79%,2.54,0,2.61,Not At-Risk
+SAR520,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,Above 80%,Below 25%,60-69%,2.57,0,2.65,Not At-Risk
+SAR521,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,Above 80%,50-74%,70-79%,2.8,0,2.86,Not At-Risk
+SAR522,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,65-80%,50-74%,60-69%,1.96,0,2.82,Not At-Risk
+SAR523,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,Below 25%,70-79%,1.82,0,2.51,Not At-Risk
+SAR524,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,25,50-64%,80-89%,65-80%,Below 25%,80-89%,1.76,1,2.45,At-Risk
+SAR525,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,21,50-64%,70-79%,65-80%,25-49%,70-79%,1.73,3,1.8,At-Risk
+SAR526,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,25-49%,70-79%,1.91,0,2.77,Not At-Risk
+SAR527,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,50-64%,70-79%,Above 80%,Below 25%,70-79%,2.28,0,2.72,Not At-Risk
+SAR528,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,60-69%,50-64%,Below 25%,60-69%,3.61,0,3.59,Not At-Risk
+SAR529,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,65-80%,50-74%,60-69%,3.09,0,2.65,Not At-Risk
+SAR530,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,Above 80%,25-49%,70-79%,2.19,0,2.56,Not At-Risk
+SAR531,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,65-80%,Below 25%,80-89%,2.96,0,2.83,Not At-Risk
+SAR532,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,Above 80%,Below 25%,90-100%,2.98,0,2.95,Not At-Risk
+SAR533,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,60-69%,Above 80%,25-49%,60-69%,2.81,0,2.71,Not At-Risk
+SAR534,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,24,65-80%,90-100%,Above 80%,Below 25%,90-100%,1.24,1,2.19,At-Risk
+SAR535,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,25-49%,70-79%,2.76,0,2.66,Not At-Risk
+SAR536,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,65-80%,50-74%,70-79%,3.44,0,3.37,Not At-Risk
+SAR537,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,Above 80%,25-49%,90-100%,3.06,0,2.92,Not At-Risk
+SAR538,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,Above 80%,Below 25%,90-100%,3.04,0,2.96,Not At-Risk
+SAR539,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,60-69%,Above 80%,25-49%,60-69%,3.02,0,2.76,Not At-Risk
+SAR540,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,25-49%,70-79%,3.26,0,3.19,Not At-Risk
+SAR541,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,Above 80%,Below 25%,80-89%,3.35,0,3.25,Not At-Risk
+SAR542,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,50-64%,70-79%,65-80%,Below 25%,70-79%,2.57,1,2.44,At-Risk
+SAR543,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,Above 80%,Below 25%,90-100%,3.61,0,3.21,Not At-Risk
+SAR544,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,80-89%,Above 80%,Below 25%,80-89%,3.11,0,2.84,Not At-Risk
+SAR545,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,50-64%,Below 25%,90-100%,2.91,0,2.73,Not At-Risk
+SAR546,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,Below 25%,90-100%,2.52,0,2.51,Not At-Risk
+SAR547,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,Above 80%,Below 25%,70-79%,2.78,0,2.71,Not At-Risk
+SAR548,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,Below 25%,90-100%,3.1,0,3.13,Not At-Risk
+SAR549,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,Above 80%,Below 25%,90-100%,2.39,1,2.38,At-Risk
+SAR550,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,Above 80%,Below 25%,90-100%,3.22,0,3.12,Not At-Risk
+SAR551,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,80-89%,Above 80%,Below 25%,80-89%,2.39,0,2.68,Not At-Risk
+SAR552,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,50-64%,90-100%,Above 80%,Below 25%,90-100%,3.04,0,3.03,Not At-Risk
+SAR553,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,65-80%,50-74%,70-79%,2.7,0,2.9,Not At-Risk
+SAR554,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,Below 25%,70-79%,2.28,1,2.41,At-Risk
+SAR555,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,Above 80%,Below 25%,80-89%,3.37,0,3.1,Not At-Risk
+SAR556,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,80-89%,Above 80%,Below 25%,80-89%,3.63,0,3.16,Not At-Risk
+SAR557,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,Above 80%,Below 25%,60-69%,3.22,0,3.17,Not At-Risk
+SAR558,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,Above 80%,25-49%,70-79%,2.7,0,2.75,Not At-Risk
+SAR559,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,65-80%,25-49%,60-69%,2.96,0,3.22,Not At-Risk
+SAR560,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,65-80%,25-49%,60-69%,2.81,0,2.84,Not At-Risk
+SAR561,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,80-89%,65-80%,25-49%,80-89%,2.35,0,2.64,Not At-Risk
+SAR562,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,22,50-64%,90-100%,65-80%,Below 25%,90-100%,1.82,2,1.81,At-Risk
+SAR563,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,50-74%,70-79%,3.04,0,2.61,Not At-Risk
+SAR564,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,Below 25%,90-100%,2.94,0,2.98,Not At-Risk
+SAR565,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,20,65-80%,90-100%,65-80%,Below 25%,90-100%,1.95,3,1.75,At-Risk
+SAR566,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,70-79%,Above 80%,50-74%,70-79%,2.35,0,2.51,Not At-Risk
+SAR567,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,Below 25%,90-100%,2.41,1,2.43,At-Risk
+SAR568,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,65-80%,25-49%,90-100%,2.57,0,2.72,Not At-Risk
+SAR569,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,Above 80%,Below 25%,90-100%,3.02,0,3.12,Not At-Risk
+SAR570,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,70-79%,65-80%,Below 25%,70-79%,3.12,0,3.39,Not At-Risk
+SAR571,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,Below 25%,90-100%,2.87,0,3.29,Not At-Risk
+SAR572,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,Below 25%,90-100%,3.32,0,3.54,Not At-Risk
+SAR573,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,Above 80%,Below 25%,90-100%,3.18,0,3.22,Not At-Risk
+SAR574,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,50-64%,90-100%,65-80%,Below 25%,90-100%,2.74,3,1.95,At-Risk
+SAR575,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,Below 25%,90-100%,3.04,0,2.93,Not At-Risk
+SAR576,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,Above 80%,Below 25%,90-100%,3.41,0,3.52,Not At-Risk
+SAR577,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,60-69%,65-80%,Below 25%,70-79%,3.02,0,3.29,Not At-Risk
+SAR578,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,Below 25%,90-100%,2.54,0,3.08,Not At-Risk
+SAR579,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,Below 25%,90-100%,2.91,0,2.66,Not At-Risk
+SAR580,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,Below 25%,90-100%,3.7,0,3.41,Not At-Risk
+SAR581,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,22,50-64%,80-89%,50-64%,Below 25%,80-89%,1.95,3,1.92,At-Risk
+SAR582,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,Above 80%,90-100%,65-80%,Below 25%,90-100%,2.87,0,3.04,Not At-Risk
+SAR583,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,50-64%,90-100%,50-64%,Below 25%,90-100%,3.24,0,3.52,Not At-Risk
+SAR584,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,90-100%,65-80%,50-74%,90-100%,3.43,0,3.28,Not At-Risk
+SAR585,INST01,2024/2025,Diploma top-up Level 300,Diploma,26,26,65-80%,80-89%,65-80%,25-49%,80-89%,2.7,0,2.85,Not At-Risk
+SAR586,INST01,2023/2024,Direct entry,WASSCE,19,19,Above 80%,90-100%,Above 80%,Below 25%,90-100%,2.81,0,2.83,Not At-Risk
+SAR587,INST01,2023/2024,Direct entry,WASSCE,19,19,Above 80%,90-100%,Above 80%,Below 25%,90-100%,3.48,0,3.26,Not At-Risk
+SAR588,INST01,2023/2024,Direct entry,WASSCE,19,19,Above 80%,90-100%,Above 80%,Below 25%,90-100%,3.26,0,3.35,Not At-Risk
+SAR589,INST01,2023/2024,Direct entry,WASSCE,19,19,65-80%,90-100%,Above 80%,Below 25%,90-100%,2.52,0,2.81,Not At-Risk
+SAR590,INST01,2023/2024,Direct entry,WASSCE,19,19,65-80%,90-100%,65-80%,Below 25%,90-100%,2.81,3,2.24,At-Risk
+SAR591,INST01,2023/2024,Direct entry,WASSCE,19,19,65-80%,90-100%,65-80%,Below 25%,90-100%,2.76,2,2.42,At-Risk
+SAR592,INST01,2023/2024,Direct entry,WASSCE,19,19,Above 80%,90-100%,Above 80%,Below 25%,90-100%,3.05,0,3.11,Not At-Risk
+SAR593,INST01,2023/2024,Direct entry,WASSCE,19,19,65-80%,90-100%,Above 80%,Below 25%,90-100%,2.5,0,2.75,Not At-Risk
+SAR594,INST01,2023/2024,Direct entry,WASSCE,19,15,50-64%,90-100%,65-80%,Below 25%,90-100%,1.95,4,1.93,At-Risk
+SAR595,INST01,2023/2024,Direct entry,WASSCE,19,19,50-64%,90-100%,65-80%,Below 25%,90-100%,2.1,1,2.19,At-Risk
+SAR596,INST01,2023/2024,Direct entry,WASSCE,19,19,65-80%,90-100%,Above 80%,Below 25%,90-100%,2.6,0,2.73,Not At-Risk
+SAR597,INST01,2023/2024,Direct entry,WASSCE,19,15,50-64%,80-89%,65-80%,Below 25%,80-89%,1.63,4,1.73,At-Risk
+SAR598,INST01,2023/2024,Direct entry,WASSCE,19,19,Above 80%,90-100%,Above 80%,Below 25%,90-100%,3.24,0,3.05,Not At-Risk
+SAR599,INST01,2023/2024,Direct entry,WASSCE,19,19,65-80%,90-100%,65-80%,Below 25%,90-100%,2.78,2,2.36,At-Risk
+SAR600,INST01,2023/2024,Direct entry,WASSCE,19,19,Above 80%,90-100%,Above 80%,Below 25%,90-100%,3.33,0,3.21,Not At-Risk
+SAR601,INST01,2023/2024,Direct entry,WASSCE,19,19,Above 80%,90-100%,Above 80%,Below 25%,90-100%,3.13,0,2.84,Not At-Risk
+SAR602,INST01,2023/2024,Direct entry,WASSCE,19,19,65-80%,90-100%,Above 80%,Below 25%,90-100%,2.85,0,2.66,Not At-Risk
+SAR603,INST01,2023/2024,Direct entry,WASSCE,19,19,65-80%,90-100%,65-80%,Below 25%,90-100%,2.56,2,2.26,At-Risk

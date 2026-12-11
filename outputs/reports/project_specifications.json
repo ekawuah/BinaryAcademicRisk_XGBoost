@@ -1,0 +1,29 @@
+{
+    "project_name": "SP_XGBOOST",
+    "research_title": "An Explainable XGBoost Framework for Binary Academic Risk Classification Among Nursing Students at a Ghanaian Higher Education Institution: SHAP-Based Feature Selection and Hyperparameter Optimisation",
+    "study_design": "Retrospective analytical study using historical academic registry records",
+    "study_population": "Nursing students",
+    "study_setting": "One selected higher education institution in Ghana",
+    "prediction_point": "After Semester 1 results are released",
+    "prediction_outcome": "Year 1 binary academic risk",
+    "eligibility_rule": "Primary modelling population excludes students whose Semester 1 failure was already officially recorded at the prediction point",
+    "target_variable": "AT_RISK",
+    "target_definition": {
+        "At_Risk": "CGPA_Y1 < 2.50 OR FAIL_COUNT_Y1 >= 1",
+        "Not_At_Risk": "CGPA_Y1 >= 2.50 AND FAIL_COUNT_Y1 = 0"
+    },
+    "candidate_predictors": [
+        "ENTRY_ROUTE",
+        "EXAM_AVG_S1",
+        "ATT_RATE_S1",
+        "CA_AVG_S1",
+        "LATE_ASSIGN_S1",
+        "CLIN_ATT_S1",
+        "GPA_S1"
+    ],
+    "proposed_framework": "SHAP-based feature selection combined with Optuna-based hyperparameter optimisation",
+    "proposed_primary_metric": "Average Precision (PR-AUC)",
+    "proposed_validation": "Nested stratified cross-validation, subject to fold-feasibility checks",
+    "dataset_filename": "NursingAcademicRiskData.csv",
+    "dataset_sha256": "f2ee8fd3b900b93f8d1b1f663c63dda0cdb0aa6f18a4f49910cce718e6a6b438"
+}
